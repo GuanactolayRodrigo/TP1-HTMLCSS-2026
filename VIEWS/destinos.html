@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Turismo | Descubre el Mundo</title>
+    <link rel="stylesheet" href="../STYLE/styles.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">Mundo<span>Viajes</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#">Inicio</a></li>
+                <li class="dropdown">
+                    <a href="#">Destinos ▾</a>
+                    <div class="mega-menu">
+                        <div class="column">
+                            <h3>Por Categoría</h3>
+                            <a href="#">Naturaleza</a>
+                            <a href="#">Cultural</a>
+                            <a href="#">Playa</a>
+                        </div>
+                        <div class="column">
+                            <h3>Populares</h3>
+                            <a href="#">París</a>
+                            <a href="#">Tokio</a>
+                            <a href="#">Roma</a>
+                        </div>
+                    </div>
+                </li>
+                <li><a href="#">Agencias</a></li>
+                <li><a href="#">Precios</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+    <h1 style="text-align:center; padding: 20px;">Catálogo de Destinos</h1>
+    
+    <input type="radio" name="filtro" id="filtro-todos" class="filtro-radio" checked>
+    <input type="radio" name="filtro" id="filtro-playa" class="filtro-radio">
+    <input type="radio" name="filtro" id="filtro-cultural" class="filtro-radio">
+
+    <div class="filtros-labels">
+        <label for="filtro-todos">Todos</label>
+        <label for="filtro-playa">Sol y Playa</label>
+        <label for="filtro-cultural">Cultural</label>
+    </div>
+
+    <div class="masonry-grid">
+        <div class="item playa">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Playa">
+            <div class="item-overlay"><h3>Maldivas</h3></div>
+        </div>
+        <div class="item cultural">
+            <img src="https://images.unsplash.com/photo-1548625361-ec0ebc2541a7" alt="Cultura">
+            <div class="item-overlay"><h3>Roma</h3></div>
+        </div>
+        <div class="item playa">
+            <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206" alt="Playa Alta" style="height: 400px; object-fit: cover;">
+            <div class="item-overlay"><h3>Bora Bora</h3></div>
+        </div>
+    </div>
+</main>
+
+
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="newsletter">
+                <h3>Suscríbete</h3>
+                <form>
+                    <input type="email" placeholder="Tu correo electrónico" required>
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+            <div class="mapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509374!2d144.95373531550415!3d-37.817209742021234!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzfCsDQ5JzAyLjAiUyAxNDTCsDU3JzIxLjEiRQ!5e0!3m2!1sen!2sus!4v1614736561135!5m2!1sen!2sus" width="300" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
